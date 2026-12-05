@@ -1,0 +1,22 @@
+ternz
+Copyright 2026 Bellverse Labs, Inc.
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+------------------------------------------------------------------------
+
+This distribution includes a losslessly compressed copy of a third-party
+model checkpoint. Unpacking the .tz archive with ternz restores the original
+file byte-for-byte; the weights are not modified.
+
+Ternary-Bonsai-1.7B (Q2_0 g64)
+Source:  https://huggingface.co/prism-ml/Ternary-Bonsai-1.7B-gguf
+File:    Ternary-Bonsai-1.7B-Q2_0_g64.gguf
+SHA-256: 6d0ecb3d9055969b5cde332b6fdb60e67ed3599e9f73e56b977731e1467e5c91
+License: Apache License, Version 2.0 (see LICENSE)
+
+Upstream NOTICE.txt (reproduced verbatim):
+
+This software is copyright 2026-present Prism ML, Inc. It is available under the Apache 2.0 license.
+If you publicly deploy or redistribute this software, we would appreciate attribution such as: “Created using Bonsai by Prism ML."
+
+This software is built from Qwen3-1.7B, Copyright 2024 Alibaba Cloud, which is available under the Apache 2.0 License: https://huggingface.co/Qwen/Qwen3-1.7B/blob/main/LICENSE
